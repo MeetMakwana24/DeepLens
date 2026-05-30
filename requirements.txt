@@ -1,0 +1,14 @@
+opencv-python
+Pillow
+numpy
+scipy
+streamlit
+fpdf2
+torch
+torchvision
+timm
+transformers
+safetensors
+facenet-pytorch
+matplotlib
+scikit-learn

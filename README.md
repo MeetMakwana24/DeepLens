@@ -1,4 +1,4 @@
-# DeepLens — Deepfake & Image Tampering Forensic Pipeline
+# DeepLens — Deepfake & Image Forensics Framework
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/framework-Streamlit-FF4B4B.svg)](https://streamlit.io/)
